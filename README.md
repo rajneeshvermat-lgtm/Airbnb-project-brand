@@ -1,40 +1,48 @@
 # Airbnb-Inspired Lodging Marketplace
 
-A web application inspired by Airbnb that allows users to explore property listings, view home details, manage hosted properties, and add or remove favourite homes. Built using Node.js, Express.js, MongoDB, and EJS.
+A web application inspired by Airbnb that allows users to explore property listings, view detailed information about homes, manage their own hosted properties, and save or remove favourite homes.
+
+Built using **Node.js, Express.js, MongoDB, and EJS**.
 
 ## Features
 
-- Browse available homes and property listings
-- View individual property details
-- Add new home listings
-- Edit existing home details
-- Add homes to favourites
-- Remove homes from favourites
-- Server-side rendering using EJS templates
-- Responsive user interface with CSS and Tailwind CSS
+- Browse available homes and property listings.
+- View individual property details.
+- User authentication with signup and login.
+- Add new home listings.
+- Edit existing home details.
+- Manage hosted properties.
+- Add homes to favourites.
+- Remove homes from favourites.
+- Upload property images.
+- Server-side rendering using EJS templates.
+- Responsive user interface with CSS and Tailwind CSS.
 
 ## Tech Stack
 
 - **Backend:** Node.js, Express.js
-- **Database:** MongoDB
+- **Database:** MongoDB, Mongoose
 - **Templating Engine:** EJS
 - **Frontend:** HTML, CSS, Tailwind CSS
+- **Authentication:** User authentication
 - **Development Tools:** npm, Nodemon
 
 ## Project Structure
 
 ```text
-lec-16-airbnb-mongodb/
+Airbnb-Home-Type-Project/
 ├── controllers/
 ├── data/
 ├── models/
 ├── public/
 ├── routes/
+├── uploads/
 ├── utils/
 ├── views/
 ├── app.js
 ├── nodemon.json
 ├── package.json
+├── package-lock.json
 └── .gitignore
 ```
 
@@ -49,7 +57,7 @@ git clone YOUR_REPOSITORY_URL
 ### 2. Navigate to the project folder
 
 ```bash
-cd lec-16-airbnb-mongodb
+cd Airbnb-Home-Type-Project
 ```
 
 ### 3. Install dependencies
@@ -63,12 +71,12 @@ npm install
 Create a `.env` file in the project root and add your MongoDB connection string:
 
 ```env
-MONGO_URL=your_mongodb_connection_string
+DB_PATH=your_mongodb_connection_string
 ```
 
 Make sure your MongoDB database and network access are configured correctly.
 
-Update your database connection code to read the environment variable using `process.env.MONGO_URL`. If needed, install and configure `dotenv` to load the `.env` file.
+The application uses `dotenv` to load environment variables.
 
 ### 5. Run the application
 
@@ -78,23 +86,23 @@ npm start
 
 Open your browser and visit:
 
-http://localhost:3000
+[http://localhost:3004](http://localhost:3004)
 
 ## Environment Variables
 
 | Variable | Description |
 |---|---|
-| `MONGO_URL` | MongoDB connection string |
+| `DB_PATH` | MongoDB connection string |
 
 **Security:** Never commit your `.env` file, database password, or other secret credentials to GitHub.
 
 ## Future Improvements
 
-- User authentication and authorization
-- Property booking functionality
-- Search and filtering options
-- Image upload functionality
-- User reviews and ratings
+- Property booking functionality.
+- Search and filtering options.
+- User reviews and ratings.
+- Improved property management.
+- Enhanced user profiles.
 
 ## Author
 
